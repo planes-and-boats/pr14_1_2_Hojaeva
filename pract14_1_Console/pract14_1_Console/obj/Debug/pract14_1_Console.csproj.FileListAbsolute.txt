@@ -1,0 +1,7 @@
+C:\Ходжаева ПР-21\pract14_1_Console\pract14_1_Console\bin\Debug\pract14_1_Console.exe.config
+C:\Ходжаева ПР-21\pract14_1_Console\pract14_1_Console\bin\Debug\pract14_1_Console.exe
+C:\Ходжаева ПР-21\pract14_1_Console\pract14_1_Console\bin\Debug\pract14_1_Console.pdb
+C:\Ходжаева ПР-21\pract14_1_Console\pract14_1_Console\obj\Debug\pract14_1_Console.csproj.AssemblyReference.cache
+C:\Ходжаева ПР-21\pract14_1_Console\pract14_1_Console\obj\Debug\pract14_1_Console.csproj.CoreCompileInputs.cache
+C:\Ходжаева ПР-21\pract14_1_Console\pract14_1_Console\obj\Debug\pract14_1_Console.exe
+C:\Ходжаева ПР-21\pract14_1_Console\pract14_1_Console\obj\Debug\pract14_1_Console.pdb
