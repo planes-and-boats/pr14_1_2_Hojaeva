@@ -1,0 +1,17 @@
+C:\Users\Пользователь\Desktop\Бред\Алгоритмизация\pract14_2_WindowsForms\pract14_2_WindowsForms\obj\Debug\net8.0-windows\pract14_2_WindowsForms.Form1.resources
+C:\Users\Пользователь\Desktop\Бред\Алгоритмизация\pract14_2_WindowsForms\pract14_2_WindowsForms\obj\Debug\net8.0-windows\pract14_2_WindowsForms.csproj.GenerateResource.cache
+C:\Users\Пользователь\Desktop\Бред\Алгоритмизация\pract14_2_WindowsForms\pract14_2_WindowsForms\obj\Debug\net8.0-windows\pract14_2_WindowsForms.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Пользователь\Desktop\Бред\Алгоритмизация\pract14_2_WindowsForms\pract14_2_WindowsForms\obj\Debug\net8.0-windows\pract14_2_WindowsForms.AssemblyInfoInputs.cache
+C:\Users\Пользователь\Desktop\Бред\Алгоритмизация\pract14_2_WindowsForms\pract14_2_WindowsForms\obj\Debug\net8.0-windows\pract14_2_WindowsForms.AssemblyInfo.cs
+C:\Users\Пользователь\Desktop\Бред\Алгоритмизация\pract14_2_WindowsForms\pract14_2_WindowsForms\obj\Debug\net8.0-windows\pract14_2_WindowsForms.csproj.CoreCompileInputs.cache
+C:\Users\Пользователь\Desktop\Бред\Алгоритмизация\pract14_2_WindowsForms\pract14_2_WindowsForms\obj\Debug\net8.0-windows\pract14_2_WindowsForms.sourcelink.json
+C:\Users\Пользователь\Desktop\Бред\Алгоритмизация\pract14_2_WindowsForms\pract14_2_WindowsForms\bin\Debug\net8.0-windows\pract14_2_WindowsForms.exe
+C:\Users\Пользователь\Desktop\Бред\Алгоритмизация\pract14_2_WindowsForms\pract14_2_WindowsForms\bin\Debug\net8.0-windows\pract14_2_WindowsForms.deps.json
+C:\Users\Пользователь\Desktop\Бред\Алгоритмизация\pract14_2_WindowsForms\pract14_2_WindowsForms\bin\Debug\net8.0-windows\pract14_2_WindowsForms.runtimeconfig.json
+C:\Users\Пользователь\Desktop\Бред\Алгоритмизация\pract14_2_WindowsForms\pract14_2_WindowsForms\bin\Debug\net8.0-windows\pract14_2_WindowsForms.dll
+C:\Users\Пользователь\Desktop\Бред\Алгоритмизация\pract14_2_WindowsForms\pract14_2_WindowsForms\bin\Debug\net8.0-windows\pract14_2_WindowsForms.pdb
+C:\Users\Пользователь\Desktop\Бред\Алгоритмизация\pract14_2_WindowsForms\pract14_2_WindowsForms\obj\Debug\net8.0-windows\pract14_2_WindowsForms.dll
+C:\Users\Пользователь\Desktop\Бред\Алгоритмизация\pract14_2_WindowsForms\pract14_2_WindowsForms\obj\Debug\net8.0-windows\refint\pract14_2_WindowsForms.dll
+C:\Users\Пользователь\Desktop\Бред\Алгоритмизация\pract14_2_WindowsForms\pract14_2_WindowsForms\obj\Debug\net8.0-windows\pract14_2_WindowsForms.pdb
+C:\Users\Пользователь\Desktop\Бред\Алгоритмизация\pract14_2_WindowsForms\pract14_2_WindowsForms\obj\Debug\net8.0-windows\pract14_2_WindowsForms.genruntimeconfig.cache
+C:\Users\Пользователь\Desktop\Бред\Алгоритмизация\pract14_2_WindowsForms\pract14_2_WindowsForms\obj\Debug\net8.0-windows\ref\pract14_2_WindowsForms.dll
